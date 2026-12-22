@@ -4,6 +4,8 @@
 
 **When does electricity use peak, and how much can weather and time explain?**
 
+**[Open the live EcoDwell dashboard](https://energy-consumption-data-science.vercel.app/)**
+
 [Explore the notebook](notebooks/energy_analysis.ipynb) · [Browse the data](data/processed/) · [Compare models](#model-comparison) · [Run locally](#run-locally)
 
 </div>
